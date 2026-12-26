@@ -1,0 +1,38 @@
+🖥️ Windows
+
+1. Download Python: Go to python.org, download Python 3.x and install it (check "Add Python to PATH" during installation).
+2. Download the file: Save YouTube20Like.py to your computer.
+3. Open Terminal: Press Win + R, type cmd and press Enter.
+4. Navigate to the folder: Use cd C:\file\location to go to the folder containing the file.
+5. Run it: Type python YouTube20Like.py and press Enter.
+
+🍎 macOS
+
+1. Install Python: Open Terminal and type python3 --version. If not installed, download it from python.org.
+2. Download the file: Save YouTube20Like.py.
+3. Open Terminal: Use Spotlight (Cmd + Space) to search for "Terminal".
+4. Navigate to the folder: Use cd /file/location.
+5. Run it: Type python3 YouTube20Like.py and press Enter.
+
+🐧 Linux
+
+1. Check Python: Type python3 --version in Terminal. If missing, install with sudo apt install python3.
+2. Download the file: Save YouTube20Like.py.
+3. Open Terminal: Press Ctrl + Alt + T.
+4. Navigate to the folder: cd /file/location
+5. Run it: python3 YouTube20Like.py
+
+📱 Android
+
+1. Install Termux: Download the Termux app from Google Play.
+2. Install Python: Type pkg install python in Termux.
+3. Download the file: Save YouTube20Like.py to your phone (Downloads folder).
+4. Grant permission: Run termux-setup-storage and approve the permission request.
+5. Navigate to the folder: cd ~/storage/downloads
+6. Run it: python YouTube20Like.py
+
+🍏 iOS (iPhone/iPad)
+
+1. Install Pythonista or Pyto from the App Store.
+2. Import the file: Add YouTube20Like.py to the app (via the Files app).
+3. Run it: Open the file and tap the Run button.
